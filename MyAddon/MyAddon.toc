@@ -1,0 +1,16 @@
+## Interface: 120000
+## Title: MyAddon
+## Notes: Extensible addon skeleton with a settings panel.
+## Version: 0.1.0
+## SavedVariables: MyAddonDB
+
+# PLACEHOLDER interface number. Get the real one in-game with:
+#   /dump select(4, GetBuildInfo())
+# and replace 120000 above. Several values can be listed, comma-separated.
+
+# Load order matters: Core first, then Settings, then modules.
+Core.lua
+Settings.lua
+
+# Modules: add one line per feature file.
+Modules\Example.lua
